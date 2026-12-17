@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.bin
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.wav
+qairt/
+runtime/qnn_worker_v3
+models/
